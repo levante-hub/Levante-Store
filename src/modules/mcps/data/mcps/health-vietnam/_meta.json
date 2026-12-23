@@ -1,0 +1,8 @@
+{
+  "service": "health-vietnam",
+  "displayName": "Health Vietnam",
+  "description": "Multilingual evidence-based health reference, 60 clinical calculators, 52 health quizzes, and 134,700+ Vietnam medical & BHYT facilities (educational reference only, Zero-PHI)",
+  "website": "https://healthvietnam.com",
+  "icon": "book-open",
+  "category": "documentation"
+}
