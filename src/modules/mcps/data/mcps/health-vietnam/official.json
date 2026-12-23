@@ -1,0 +1,36 @@
+{
+  "$schema": "../_schema.json",
+  "id": "health-vietnam",
+  "name": "health_vietnam",
+  "displayName": "Health Vietnam",
+  "description": "Zero-auth read-only Remote MCP with 12 tools covering 60 clinical calculators, 52 health quiz methodologies, evidence-based health guides across 8 languages, and 134,700+ Vietnam medical & BHYT facilities (educational reference only, Zero-PHI)",
+  "category": "documentation",
+  "icon": "book-open",
+  "source": "official",
+  "maintainer": {
+    "name": "Health Vietnam",
+    "url": "https://healthvietnam.com",
+    "github": "healthvietnam"
+  },
+  "status": "active",
+  "version": "1.2.0",
+  "transport": "streamable-http",
+  "auth": {
+    "type": "none",
+    "note": "No authentication or API key required (public read-only, fair-use rate-limited, strict Zero-PHI; educational reference only)."
+  },
+  "inputs": {},
+  "configuration": {
+    "template": {
+      "type": "streamable-http",
+      "url": "https://healthvietnam.com/mcp"
+    }
+  },
+  "metadata": {
+    "homepage": "https://healthvietnam.com/en/ai-agent",
+    "repository": "https://github.com/healthvietnam/healthvietnam.com",
+    "author": "Health Vietnam",
+    "addedAt": "2026-12-24",
+    "lastUpdated": "2026-12-24"
+  }
+}
